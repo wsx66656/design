@@ -1,0 +1,159 @@
+{
+  "dataset": "DataHarmonizationBenchmark:ChEMBL/Joinable/assays_both_50_1_ac1_ev",
+  "category": "LargeInstance",
+  "data_type": "SLD",
+  "instance_scale": "large",
+  "match_count": 3,
+  "threshold": 0.54,
+  "normalize_before_match": false,
+  "model_type": "distribution_aware_unsupervised",
+  "selected_toolchain": "sld_large_distribution",
+  "matches": [
+    {
+      "source_id": "source.csv.assay_id",
+      "target_id": "target.csv.assays_assay_id",
+      "ltable_id": "source.csv.assay_id",
+      "rtable_id": "target.csv.assays_assay_id",
+      "source_table": "source.csv",
+      "source_column": "assay_id",
+      "source_type": "numeric",
+      "target_table": "target.csv",
+      "target_column": "assays_assay_id",
+      "target_type": "numeric",
+      "confidence": 0.709150806307222,
+      "rank": 1,
+      "match_method": "large_instance_distribution_match",
+      "gold_label": null,
+      "evidence": {
+        "name_similarity": 0.6956521739130435,
+        "token_similarity": 0.6666666666666666,
+        "type_compatibility": 1.0,
+        "null_ratio_similarity": 1.0,
+        "uniqueness_similarity": 1.0,
+        "top_value_overlap": 0.0,
+        "mean_length_similarity": 0.8855330299269066,
+        "numeric_distribution_similarity": 0.6753721843237195,
+        "value_signature_similarity": 0.5205818484383729,
+        "baseline_score": 0.709150806307222
+      }
+    },
+    {
+      "source_id": "source.csv.assay_tax_id",
+      "target_id": "target.csv.assays_tid",
+      "ltable_id": "source.csv.assay_tax_id",
+      "rtable_id": "target.csv.assays_tid",
+      "source_table": "source.csv",
+      "source_column": "assay_tax_id",
+      "source_type": "numeric",
+      "target_table": "target.csv",
+      "target_column": "assays_tid",
+      "target_type": "numeric",
+      "confidence": 0.6538201841550009,
+      "rank": 1,
+      "match_method": "large_instance_distribution_match",
+      "gold_label": null,
+      "evidence": {
+        "name_similarity": 0.8181818181818182,
+        "token_similarity": 0.0,
+        "type_compatibility": 1.0,
+        "null_ratio_similarity": 0.5924,
+        "uniqueness_similarity": 0.9885557056043214,
+        "top_value_overlap": 0.0,
+        "mean_length_similarity": 0.7596263799131264,
+        "numeric_distribution_similarity": 0.7077551782237925,
+        "value_signature_similarity": 0.1697014823935845,
+        "baseline_score": 0.6538201841550009
+      }
+    },
+    {
+      "source_id": "source.csv.assay_type",
+      "target_id": "target.csv.assays_relationship_type",
+      "ltable_id": "source.csv.assay_type",
+      "rtable_id": "target.csv.assays_relationship_type",
+      "source_table": "source.csv",
+      "source_column": "assay_type",
+      "source_type": "text",
+      "target_table": "target.csv",
+      "target_column": "assays_relationship_type",
+      "target_type": "text",
+      "confidence": 0.5793717647058824,
+      "rank": 1,
+      "match_method": "large_instance_distribution_match",
+      "gold_label": null,
+      "evidence": {
+        "name_similarity": 0.5882352941176471,
+        "token_similarity": 0.25,
+        "type_compatibility": 1.0,
+        "null_ratio_similarity": 1.0,
+        "uniqueness_similarity": 0.9996,
+        "top_value_overlap": 0.0,
+        "mean_length_similarity": 1.0,
+        "numeric_distribution_similarity": 0.25,
+        "value_signature_similarity": 0.0,
+        "baseline_score": 0.5793717647058824
+      },
+      "review_required": true,
+      "review_reason": "confidence_in_ambiguous_band"
+    }
+  ],
+  "evaluation": {
+    "metric_family": "large_instance_schema",
+    "raw_table_pair_count": 3,
+    "evaluated_table_pair_count": 3,
+    "candidate_count": 157,
+    "raw_candidate_count": 192,
+    "candidate_pruning_ratio": 0.18229166666666663,
+    "matched_source_count": 3,
+    "matched_target_count": 3,
+    "threshold": 0.54,
+    "top_k_per_source": 1,
+    "top_n_columns_per_source": 12,
+    "min_candidate_score": 0.2
+  },
+  "scene": "schema_with_instance_data",
+  "matching_strategy": "large_instance_distribution_matching",
+  "scene_detector": "content_heuristic_fallback",
+  "scene_confidence": 0.76,
+  "scene_evidence": "检测到大规模实例值信号和明确的实例数据表，因此判定为大量实例数据场景。",
+  "agent_actions": [
+    {
+      "action": "flag_ambiguous_matches",
+      "flagged_count": 1
+    }
+  ],
+  "agent_diagnostics": {
+    "issues": [
+      "ambiguous_results"
+    ],
+    "summary": "检测到 1 条结果落在模糊置信度区间。",
+    "suggested_actions": [
+      "finalize_report"
+    ],
+    "stats": {
+      "match_count": 3,
+      "threshold": 0.54,
+      "ambiguous_count": 1,
+      "type_conflict_count": 0,
+      "one_to_many_conflict_count": 0,
+      "uncovered_target_count": 0
+    },
+    "uncovered_targets": []
+  },
+  "agent_summary": "检测到 1 条结果落在模糊置信度区间。",
+  "feedback_cycle": null,
+  "feedback_history": [],
+  "agent_strategy_trace": [
+    "flag_ambiguous_matches"
+  ],
+  "agent_issue_strategy_map": [
+    {
+      "issue": "ambiguous_results",
+      "strategy": "flag_ambiguous_matches"
+    }
+  ],
+  "feedback_closed_loop": {
+    "enabled": false,
+    "feedback_cycle_count": 0,
+    "final_feedback_actions": []
+  }
+}

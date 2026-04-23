@@ -1,0 +1,342 @@
+{
+  "smd_hard_negatives": {
+    "datasets": {
+      "mimic_2_omop": {
+        "dataset_key": "mimic_2_omop",
+        "total_records": 34,
+        "unique_pairs": 34,
+        "frequent_confusions": [
+          {
+            "pair_key": "CAREGIVERS::CGID=>SURVEY_CONDUCT::provider_id",
+            "count": 1,
+            "source_id": "CAREGIVERS::CGID",
+            "target_id": "SURVEY_CONDUCT::provider_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.832500027007689
+          },
+          {
+            "pair_key": "CHARTEVENTS::HADM_ID=>VISIT_OCCURRENCE::visit_occurrence_id",
+            "count": 1,
+            "source_id": "CHARTEVENTS::HADM_ID",
+            "target_id": "VISIT_OCCURRENCE::visit_occurrence_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9732343217820887
+          },
+          {
+            "pair_key": "CHARTEVENTS::VALUE=>MEASUREMENT::value_as_concept_id",
+            "count": 1,
+            "source_id": "CHARTEVENTS::VALUE",
+            "target_id": "MEASUREMENT::value_as_concept_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.39673127652708967
+          },
+          {
+            "pair_key": "CHARTEVENTS::VALUEUOM=>MEASUREMENT::unit_source_value",
+            "count": 1,
+            "source_id": "CHARTEVENTS::VALUEUOM",
+            "target_id": "MEASUREMENT::unit_source_value",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9899448774862648
+          },
+          {
+            "pair_key": "CPTEVENTS::CHARTDATE=>PROCEDURE_OCCURRENCE::procedure_datetime",
+            "count": 1,
+            "source_id": "CPTEVENTS::CHARTDATE",
+            "target_id": "PROCEDURE_OCCURRENCE::procedure_datetime",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9805150240305954
+          },
+          {
+            "pair_key": "CPTEVENTS::CPT_NUMBER=>MEASUREMENT::value_as_number",
+            "count": 1,
+            "source_id": "CPTEVENTS::CPT_NUMBER",
+            "target_id": "MEASUREMENT::value_as_number",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.6485079105287557
+          },
+          {
+            "pair_key": "DATETIMEEVENTS::CHARTTIME=>OBSERVATION::value_as_datetime",
+            "count": 1,
+            "source_id": "DATETIMEEVENTS::CHARTTIME",
+            "target_id": "OBSERVATION::value_as_datetime",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9766564488122627
+          },
+          {
+            "pair_key": "ICUSTAYS::HADM_ID=>VISIT_OCCURRENCE::visit_occurrence_id",
+            "count": 1,
+            "source_id": "ICUSTAYS::HADM_ID",
+            "target_id": "VISIT_OCCURRENCE::visit_occurrence_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9518054496686846
+          },
+          {
+            "pair_key": "INPUTEVENTS_CV::HADM_ID=>VISIT_OCCURRENCE::visit_occurrence_id",
+            "count": 1,
+            "source_id": "INPUTEVENTS_CV::HADM_ID",
+            "target_id": "VISIT_OCCURRENCE::visit_occurrence_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9495183157024344
+          },
+          {
+            "pair_key": "INPUTEVENTS_CV::AMOUNTUOM=>DRUG_EXPOSURE::person_id",
+            "count": 1,
+            "source_id": "INPUTEVENTS_CV::AMOUNTUOM",
+            "target_id": "DRUG_EXPOSURE::person_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.009363306551456682
+          },
+          {
+            "pair_key": "LABEVENTS::HADM_ID=>VISIT_OCCURRENCE::visit_occurrence_id",
+            "count": 1,
+            "source_id": "LABEVENTS::HADM_ID",
+            "target_id": "VISIT_OCCURRENCE::visit_occurrence_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9705151872165106
+          },
+          {
+            "pair_key": "OUTPUTEVENTS::HADM_ID=>VISIT_OCCURRENCE::visit_occurrence_id",
+            "count": 1,
+            "source_id": "OUTPUTEVENTS::HADM_ID",
+            "target_id": "VISIT_OCCURRENCE::visit_occurrence_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.9732343217820887
+          },
+          {
+            "pair_key": "PRESCRIPTIONS::ENDDATE=>DRUG_EXPOSURE::drug_exposure_start_date",
+            "count": 1,
+            "source_id": "PRESCRIPTIONS::ENDDATE",
+            "target_id": "DRUG_EXPOSURE::drug_exposure_start_date",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.6451673194244031
+          },
+          {
+            "pair_key": "PRESCRIPTIONS::DRUG=>DRUG_EXPOSURE::person_id",
+            "count": 1,
+            "source_id": "PRESCRIPTIONS::DRUG",
+            "target_id": "DRUG_EXPOSURE::person_id",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.02412305473564387
+          },
+          {
+            "pair_key": "PROCEDUREEVENTS_MV::STARTTIME=>DEVICE_EXPOSURE::device_exposure_start_datetime",
+            "count": 1,
+            "source_id": "PROCEDUREEVENTS_MV::STARTTIME",
+            "target_id": "DEVICE_EXPOSURE::device_exposure_start_datetime",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.8902200948453814
+          },
+          {
+            "pair_key": "INPUTEVENTS_CV::CHARTTIME=>OBSERVATION::value_as_datetime",
+            "count": 1,
+            "source_id": "INPUTEVENTS_CV::CHARTTIME",
+            "target_id": "OBSERVATION::value_as_datetime",
+            "latest_ranking_score": 1.0,
+            "latest_confidence": 0.284987187694672
+          },
+          {
+            "pair_key": "PROCEDUREEVENTS_MV::STARTTIME=>LOCATION_HISTORY::start_date",
+            "count": 1,
+            "source_id": "PROCEDUREEVENTS_MV::STARTTIME",
+            "target_id": "LOCATION_HISTORY::start_date",
+            "latest_ranking_score": 0.9987429147379543,
+            "latest_confidence": 0.9687037145771713
+          },
+          {
+            "pair_key": "CPTEVENTS::CPT_NUMBER=>OBSERVATION::value_as_number",
+            "count": 1,
+            "source_id": "CPTEVENTS::CPT_NUMBER",
+            "target_id": "OBSERVATION::value_as_number",
+            "latest_ranking_score": 0.9969933550878085,
+            "latest_confidence": 0.2306753771792882
+          },
+          {
+            "pair_key": "MICROBIOLOGYEVEN::CHARTDATE=>CDM_SOURCE::cdm_release_date",
+            "count": 1,
+            "source_id": "MICROBIOLOGYEVEN::CHARTDATE",
+            "target_id": "CDM_SOURCE::cdm_release_date",
+            "latest_ranking_score": 0.9902920815563874,
+            "latest_confidence": 0.9845581701960672
+          },
+          {
+            "pair_key": "D_CPT::SECTIONHEADER=>CONCEPT::concept_id",
+            "count": 1,
+            "source_id": "D_CPT::SECTIONHEADER",
+            "target_id": "CONCEPT::concept_id",
+            "latest_ranking_score": 0.979874290290051,
+            "latest_confidence": 0.03597967430392216
+          }
+        ],
+        "last_updated": "2026-04-23T17:46:07Z",
+        "last_run_new_records": 7
+      }
+    },
+    "total_records": 34,
+    "dataset_count": 1
+  },
+  "agent_feedback_memory": {
+    "history": [
+      {
+        "timestamp": "2026-04-23T17:21:19Z",
+        "dataset": "mimic_2_omop",
+        "scene_type": "SMD",
+        "stage": "finalize",
+        "selected_toolchain": "smd_precise_llm",
+        "issues": [
+          "field_type_incompatible",
+          "target_fields_uncovered"
+        ],
+        "signals": [
+          "type_conflict",
+          "coverage_gap",
+          "semantic_rerank_needed"
+        ],
+        "actions": [
+          "enable_smd_precise_rerank"
+        ],
+        "top1_accuracy": 0.3829787234042553,
+        "f1_score": 0.38297872340425526,
+        "match_count": 47,
+        "type_conflict_count": 46,
+        "uncovered_target_count": 23
+      },
+      {
+        "timestamp": "2026-04-23T17:28:53Z",
+        "dataset": "mimic_2_omop",
+        "scene_type": "SMD",
+        "stage": "finalize",
+        "selected_toolchain": "smd_precise_llm",
+        "issues": [
+          "field_type_incompatible",
+          "target_fields_uncovered"
+        ],
+        "signals": [
+          "type_conflict",
+          "coverage_gap",
+          "semantic_rerank_needed"
+        ],
+        "actions": [
+          "mine_hard_negatives_and_retrain",
+          "enable_smd_precise_rerank"
+        ],
+        "top1_accuracy": 0.3829787234042553,
+        "f1_score": 0.38297872340425526,
+        "match_count": 47,
+        "type_conflict_count": 46,
+        "uncovered_target_count": 23
+      },
+      {
+        "timestamp": "2026-04-23T17:46:08Z",
+        "dataset": "mimic_2_omop",
+        "scene_type": "SMD",
+        "stage": "online_feedback_finalize",
+        "selected_toolchain": "smd_precise_llm",
+        "issues": [
+          "field_type_incompatible",
+          "ambiguous_results",
+          "target_fields_uncovered"
+        ],
+        "signals": [],
+        "actions": [
+          "mine_hard_negatives_and_retrain"
+        ],
+        "top1_accuracy": 0.3829787234042553,
+        "f1_score": 0.3870967741935484,
+        "match_count": 46,
+        "type_conflict_count": 45,
+        "uncovered_target_count": 22
+      }
+    ],
+    "datasets": {
+      "mimic_2_omop": {
+        "scene_type": "SMD",
+        "run_count": 3,
+        "issue_counter": {
+          "field_type_incompatible": 3,
+          "target_fields_uncovered": 3,
+          "ambiguous_results": 1
+        },
+        "action_counter": {
+          "enable_smd_precise_rerank": 2,
+          "mine_hard_negatives_and_retrain": 2
+        },
+        "last_selected_toolchain": "smd_precise_llm",
+        "last_updated": "2026-04-23T17:46:08Z",
+        "recent_history": [
+          {
+            "timestamp": "2026-04-23T17:21:19Z",
+            "dataset": "mimic_2_omop",
+            "scene_type": "SMD",
+            "stage": "finalize",
+            "selected_toolchain": "smd_precise_llm",
+            "issues": [
+              "field_type_incompatible",
+              "target_fields_uncovered"
+            ],
+            "signals": [
+              "type_conflict",
+              "coverage_gap",
+              "semantic_rerank_needed"
+            ],
+            "actions": [
+              "enable_smd_precise_rerank"
+            ],
+            "top1_accuracy": 0.3829787234042553,
+            "f1_score": 0.38297872340425526,
+            "match_count": 47,
+            "type_conflict_count": 46,
+            "uncovered_target_count": 23
+          },
+          {
+            "timestamp": "2026-04-23T17:28:53Z",
+            "dataset": "mimic_2_omop",
+            "scene_type": "SMD",
+            "stage": "finalize",
+            "selected_toolchain": "smd_precise_llm",
+            "issues": [
+              "field_type_incompatible",
+              "target_fields_uncovered"
+            ],
+            "signals": [
+              "type_conflict",
+              "coverage_gap",
+              "semantic_rerank_needed"
+            ],
+            "actions": [
+              "mine_hard_negatives_and_retrain",
+              "enable_smd_precise_rerank"
+            ],
+            "top1_accuracy": 0.3829787234042553,
+            "f1_score": 0.38297872340425526,
+            "match_count": 47,
+            "type_conflict_count": 46,
+            "uncovered_target_count": 23
+          },
+          {
+            "timestamp": "2026-04-23T17:46:08Z",
+            "dataset": "mimic_2_omop",
+            "scene_type": "SMD",
+            "stage": "online_feedback_finalize",
+            "selected_toolchain": "smd_precise_llm",
+            "issues": [
+              "field_type_incompatible",
+              "ambiguous_results",
+              "target_fields_uncovered"
+            ],
+            "signals": [],
+            "actions": [
+              "mine_hard_negatives_and_retrain"
+            ],
+            "top1_accuracy": 0.3829787234042553,
+            "f1_score": 0.3870967741935484,
+            "match_count": 46,
+            "type_conflict_count": 45,
+            "uncovered_target_count": 22
+          }
+        ]
+      }
+    },
+    "total_cycles": 3,
+    "dataset_count": 1
+  }
+}
